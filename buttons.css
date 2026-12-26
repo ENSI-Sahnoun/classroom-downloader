@@ -1,0 +1,21 @@
+.cd-card { position: relative !important; }
+.cd-button {
+  position: absolute; right: 8px; top: 50%; translate: 0 -50%; z-index: 1;
+  display: inline-grid; place-items: center;
+  box-sizing: border-box; width: 32px; height: 32px; margin: 0; padding: 0;
+  color: #146c43; background: #fff; border: 1px solid #c4cec8; border-radius: 6px;
+  cursor: pointer;
+}
+.cd-button.cd-inline { position: static; translate: none; width: 24px; height: 24px; margin-inline: 6px; vertical-align: middle; }
+.cd-button:hover { background: #e8f3ed; border-color: #146c43; }
+.cd-button:focus-visible { outline: 2px solid #146c43; outline-offset: 2px; }
+.cd-button svg {
+  width: 18px; height: 18px; pointer-events: none;
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.cd-button[data-state="busy"] { cursor: progress; }
+.cd-button[data-state="busy"] svg { animation: cd-spin 1s linear infinite; }
+.cd-button[data-state="done"] { color: #fff; background: #146c43; border-color: #146c43; }
+.cd-button[data-state="error"] { color: #a3341f; border-color: #a3341f; }
+@keyframes cd-spin { to { rotate: 1turn; } }
+@media (prefers-reduced-motion: reduce) { .cd-button[data-state="busy"] svg { animation-duration: 4s; } }

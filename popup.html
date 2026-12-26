@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Classroom Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <p id="status" role="status"></p>
+  <button id="classwork" type="button" hidden>Open the Classwork tab</button>
+  <form id="form" hidden>
+    <label class="folder">
+      <span>Downloads/Classroom/</span>
+      <input id="folder" type="text" maxlength="80" required aria-label="Class folder name">
+    </label>
+    <label class="row all"><input id="all" type="checkbox"> <span>Select all</span></label>
+    <ul id="list"></ul>
+    <details id="skipped" hidden>
+      <summary></summary>
+      <ul></ul>
+    </details>
+    <button id="go" type="submit"></button>
+  </form>
+  <ul id="progress" hidden></ul>
+  <button id="again" type="button" hidden>Scan this page</button>
+  <script src="links.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
