@@ -81,3 +81,7 @@ This runs the extension in a temporary Chromium against a made-up Classroom, so 
 Google can redesign Classroom at any time, and that may break this. If files stop showing up, `page.js` and `scan.js` are the places to look.
 
 This project isn't affiliated with Google.
+
+## License
+
+[MIT](LICENSE)
